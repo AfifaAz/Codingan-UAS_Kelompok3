@@ -1,5 +1,3 @@
-# Codingan-UAS_Kelompok3
-
 # Codingan UAS – Kelompok 3
 ## Analisis Pola Penggunaan dan Pengalaman Pengguna Aplikasi KampusKita
 
